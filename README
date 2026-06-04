@@ -1,0 +1,23 @@
+# Advanced Neon Calculator
+
+A stylish, responsive, and fully functional web-based calculator built with HTML, CSS, and JavaScript. It features a modern desktop layout with neon-glowing aesthetics and advanced mathematical functions.
+
+## Features
+
+**Standard Operations:** Addition, subtraction, multiplication, and division.
+**Advanced Math:** Trigonometry (sin, cos, tan), Logarithms (log, ln), Square Root (√), and Exponents (^).
+**Constants:** Pi (π) and Euler's number (e).
+**Modern UI:** Desktop-optimized landscape layout with a dark neon theme and responsive hover effects.
+**Error Handling:** Safely catches and handles invalid mathematical inputs.
+
+## Technologies Used
+
+**HTML5:** Semantic structure.
+**CSS3: vanilla CSS** Flexbox layout, custom glowing borders, and styling.
+**JavaScript (ES6):** Logic for DOM manipulation and mathematical string parsing.
+
+## How to Run Locally
+
+1. Clone this repository or download the ZIP file.
+2. Open the folder in your code editor.
+3. Open `calc.html` in your web browser to use the calculator.

@@ -1,0 +1,95 @@
+/* The Main Calculator Body (Landscape Desktop Aesthetic) */
+.container {
+  background-color: #106265; /* Light grey shell */
+  padding: 30px 40px;
+  border-radius: 20px;
+  box-shadow: 0px 20px 40px rgba(0, 0, 0, 0.4),
+    inset 0px 0px 10px rgba(255, 255, 255, 0.8);
+  width: 600px; /* Wider laptop-friendly width */
+  border: 2px solid #164871;
+  height: cover; /* Taller for more spacious layout */
+}
+
+/* Flexbox rows for perfect spacing */
+.row {
+  display: flex;
+  justify-content: space-between;
+  margin: 15px 0;
+  gap: 15px; /* More breathing room */
+}
+
+/* The Output Screen */
+.row input {
+  font-size: 2.8rem;
+  text-align: right;
+  padding: 10px;
+  width: 100%;
+  box-sizing: border-box;
+  border: 8px solid #222;
+  border-radius: 12px;
+  background-color: #111; /* Dark screen for contrast */
+  color: #0ff; /* Neon cyan text */
+  font-family: monospace;
+  font-weight: 300;
+  outline: none;
+  margin-bottom: 5px;
+  box-shadow: inset 0px 5px 15px rgba(0, 0, 0, 0.9);
+}
+
+/* Base Round Buttons */
+.button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 72px; /* Larger buttons for desktop */
+  height: 72px;
+  border-radius: 50%;
+  font-size: 1.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  background-color: #222; /* Keep buttons dark so neon glows */
+  color: #fff;
+  transition: all 0.2s ease-in-out;
+
+  /* Neon Cyan Styling for standard numbers */
+  border: 2px solid #0ff;
+  box-shadow: 0 0 8px rgba(0, 255, 255, 0.4),
+    inset 0 0 5px rgba(0, 255, 255, 0.2);
+}
+
+/* Standard Button Hover/Click */
+.button:hover {
+  background-color: #0ff;
+  color: #000;
+  box-shadow: 0 0 15px #0ff, 0 0 30px #0ff;
+}
+.button:active {
+  transform: scale(0.9);
+}
+
+/* Advanced Functions - Neon Green */
+.button.advanced {
+  font-size: 1.8rem;
+  border-color: #39ff14;
+  box-shadow: 0 0 8px rgba(57, 255, 20, 0.4),
+    inset 0 0 5px rgba(57, 255, 20, 0.2);
+  color: #39ff14;
+}
+.button.advanced:hover {
+  background-color: #39ff14;
+  color: #000;
+  box-shadow: 0 0 15px #39ff14, 0 0 30px #39ff14;
+}
+
+/* Operators (C, DEL, +, -, *, /, =) - Neon Pink */
+.button.operator {
+  border-color: #ff00ff;
+  box-shadow: 0 0 8px rgba(255, 0, 255, 0.4),
+    inset 0 0 5px rgba(255, 0, 255, 0.2);
+  color: #ff00ff;
+}
+.button.operator:hover {
+  background-color: #ff00ff;
+  color: #fff;
+  box-shadow: 0 0 15px #ff00ff, 0 0 30px #ff00ff;
+}

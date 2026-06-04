@@ -1,0 +1,26 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: rgb(149, 145, 145);
+}
+
+.text-center {
+  text-align: center;
+}
+.bg-red {
+  background-color: red;
+}
+.mx-pd-auto {
+  margin: auto;
+  padding: 10px;
+}
+.flex {
+  display: flex;
+}
+.flex-col {
+  flex-direction: column;
+}
+.item-center {
+  align-items: center;
+}
